@@ -612,3 +612,8 @@ a.internal.mw-gchip {
 }
 
 .mw-quest-status { color: var(--gray); font-size: 0.8em; }
+
+/* Moodboard from Pinterest's widget (no token): framed to sit with the rest of the page */
+.mw-mood-frame { padding: 0.6rem; border: 1px solid var(--lightgray); border-radius: 12px; background: var(--light); overflow: hidden; }
+.mw-mood-frame > a[data-pin-do] { display: block; padding: 1rem; text-align: center; color: var(--gray); }
+.mw-mood-frame > span { max-width: 100% !important; }

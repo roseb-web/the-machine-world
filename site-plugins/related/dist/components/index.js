@@ -616,6 +616,11 @@ a.internal.mw-gchip {
 }
 
 .mw-quest-status { color: var(--gray); font-size: 0.8em; }
+
+/* Moodboard from Pinterest's widget (no token): framed to sit with the rest of the page */
+.mw-mood-frame { padding: 0.6rem; border: 1px solid var(--lightgray); border-radius: 12px; background: var(--light); overflow: hidden; }
+.mw-mood-frame > a[data-pin-do] { display: block; padding: 1rem; text-align: center; color: var(--gray); }
+.mw-mood-frame > span { max-width: 100% !important; }
 `;
 
 // src/components/Related.tsx
@@ -783,7 +788,7 @@ var Related_default2 = (() => {
     const boardUrl = typeof fm.pinterest === "string" && /^https:\/\/([a-z]{2,3}\.)?pinterest\./i.test(fm.pinterest) ? fm.pinterest : void 0;
     const SHOWN = 12;
     const tile = (p) => /* @__PURE__ */ jsx("a", { href: p.big, class: "mw-mood-tile", target: "_blank", rel: "noopener", children: /* @__PURE__ */ jsx("img", { src: p.img, width: p.w, height: p.h, alt: p.alt ?? "", loading: "lazy" }) });
-    if (!affinity.length && !npcs.length && !places.length && !quests.length && !handouts.length && !mood.length) return null;
+    if (!affinity.length && !npcs.length && !places.length && !quests.length && !handouts.length && !mood.length && !boardUrl) return null;
     return /* @__PURE__ */ jsxs("div", { class: "mw-related", children: [
       affinity.length > 0 && /* @__PURE__ */ jsxs("section", { children: [
         /* @__PURE__ */ jsx("h2", { children: "Affinity" }),
@@ -849,11 +854,29 @@ var Related_default2 = (() => {
           ] }),
           /* @__PURE__ */ jsx("div", { class: "mw-mood-grid", children: mood.slice(SHOWN).map(tile) })
         ] })
+      ] }),
+      mood.length === 0 && boardUrl && /* @__PURE__ */ jsxs("section", { class: "mw-mood mw-mood-widget", children: [
+        /* @__PURE__ */ jsx("div", { class: "mw-mood-head", children: /* @__PURE__ */ jsx("h2", { children: "Moodboard" }) }),
+        /* @__PURE__ */ jsx("div", { class: "mw-mood-frame", children: /* @__PURE__ */ jsx("a", { "data-pin-do": "embedBoard", "data-pin-scale-height": "420", "data-pin-scale-width": "140", href: boardUrl, children: "Open the moodboard on Pinterest" }) })
       ] })
     ] });
   };
   Related.css = Related_default;
   Related.afterDOMLoaded = `
+// Moodboard widgets: Pinterest's script is loaded once, only on pages that have one,
+// and asked to draw again after each page change.
+document.addEventListener("nav", () => {
+  if (!document.querySelector(".mw-mood-widget a[data-pin-do]")) return
+  if (typeof window.mwPinBuild === "function") window.mwPinBuild()
+  else if (!document.getElementById("mw-pinit")) {
+    const s = document.createElement("script")
+    s.id = "mw-pinit"
+    s.async = true
+    s.src = "https://assets.pinterest.com/js/pinit.js"
+    s.setAttribute("data-pin-build", "mwPinBuild")
+    document.head.appendChild(s)
+  }
+})
 document.addEventListener("nav", () => {
   for (const img of document.querySelectorAll("article.mw-handouts-page img:not([data-mw-done])")) {
     img.dataset.mwDone = "1"

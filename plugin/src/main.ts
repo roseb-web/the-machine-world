@@ -287,7 +287,7 @@ export default class MachineWorldWiki extends Plugin {
     await this.saveData(this.settings);
   }
 
-  // Fetches pins for every `pinterest` link in the vault (only when publishing).
+  // With a Pinterest token: fetches pins for every `pinterest` link in the vault (only when publishing).
   // If Pinterest can't be reached, the last good pins are used, so moodboards never vanish.
   async moodboards(fetchNew: boolean): Promise<Record<string, MoodPin[]>> {
     const urls = this.app.vault
@@ -308,9 +308,8 @@ export default class MachineWorldWiki extends Plugin {
         const msg = e instanceof PinterestAuthError ? e.message : `Couldn't reach Pinterest (${(e as Error).message}).`;
         new Notice(`Moodboards: ${msg} The last saved moodboards will be used.`, 15000);
       }
-    } else if (fetchNew && urls.length && !this.settings.pinterestToken) {
-      new Notice("Moodboards: add a Pinterest token in the plugin settings to update them.", 8000);
     }
+    // No token: nothing to fetch. The wiki shows Pinterest's own board widget for each link instead.
     const wanted = new Set(urls.map(boardKey));
     return Object.fromEntries(Object.entries(this.settings.moodboardCache).filter(([k]) => wanted.has(k)));
   }
@@ -634,7 +633,7 @@ class WikiSettingTab extends PluginSettingTab {
     containerEl.createEl("h3", { text: "Moodboards" });
     new Setting(containerEl)
       .setName("Pinterest token")
-      .setDesc("The read-only token from the Pinterest developer portal (pins:read, boards:read). It lasts 30 days. Moodboards update each time you publish.")
+      .setDesc("Optional. Without one, moodboards use Pinterest's own board widget (works with sections, nothing to set up). With a read-only token from the Pinterest developer portal (pins:read, boards:read), moodboards are drawn in the wiki's own style instead, updated each time you publish.")
       .addText((t) => {
         t.inputEl.type = "password";
         t.setValue(s.pinterestToken).onChange((v) => { s.pinterestToken = v.trim(); save(); });

@@ -275,7 +275,7 @@ export default (() => {
       </a>
     )
 
-    if (!affinity.length && !npcs.length && !places.length && !quests.length && !handouts.length && !mood.length) return null
+    if (!affinity.length && !npcs.length && !places.length && !quests.length && !handouts.length && !mood.length && !boardUrl) return null
 
     return (
       <div class="mw-related">
@@ -387,6 +387,21 @@ export default (() => {
             )}
           </section>
         )}
+
+        {/* No pins fetched (no Pinterest token): Pinterest's own board widget, which needs no key.
+            Works with boards and board sections. pinit.js draws it in the browser (see afterDOMLoaded). */}
+        {mood.length === 0 && boardUrl && (
+          <section class="mw-mood mw-mood-widget">
+            <div class="mw-mood-head">
+              <h2>Moodboard</h2>
+            </div>
+            <div class="mw-mood-frame">
+              <a data-pin-do="embedBoard" data-pin-scale-height="420" data-pin-scale-width="140" href={boardUrl}>
+                Open the moodboard on Pinterest
+              </a>
+            </div>
+          </section>
+        )}
       </div>
     )
   }
@@ -395,6 +410,20 @@ export default (() => {
   // Handouts page (a Player Page with cssclasses: mw-handouts-page): each image gets its caption
   // (the text after | in the note) underneath, and opens full size when clicked.
   Related.afterDOMLoaded = `
+// Moodboard widgets: Pinterest's script is loaded once, only on pages that have one,
+// and asked to draw again after each page change.
+document.addEventListener("nav", () => {
+  if (!document.querySelector(".mw-mood-widget a[data-pin-do]")) return
+  if (typeof window.mwPinBuild === "function") window.mwPinBuild()
+  else if (!document.getElementById("mw-pinit")) {
+    const s = document.createElement("script")
+    s.id = "mw-pinit"
+    s.async = true
+    s.src = "https://assets.pinterest.com/js/pinit.js"
+    s.setAttribute("data-pin-build", "mwPinBuild")
+    document.head.appendChild(s)
+  }
+})
 document.addEventListener("nav", () => {
   for (const img of document.querySelectorAll("article.mw-handouts-page img:not([data-mw-done])")) {
     img.dataset.mwDone = "1"
