@@ -36,6 +36,10 @@ mw_coming_up:
 mw_changes:
   since:
   items:
+    - to: factions/ostrand-empire
+      title: Ostrand Empire
+      kind: updated
+      section: Factions
     - to: factions/the-ink
       title: The Ink
       kind: updated
@@ -50,7 +54,7 @@ mw_changes:
       section: Factions
     - to: places/the-varrow-lands/index
       title: The Varrow Lands
-      kind: new
+      kind: updated
       section: Places
     - to: places/the-pale-front
       title: The Pale Front
@@ -58,11 +62,11 @@ mw_changes:
       section: Places
     - to: places/the-ostrand-reach
       title: The Ostrand Reach
-      kind: new
+      kind: updated
       section: Places
     - to: places/the-mire/index
       title: The Mire
-      kind: new
+      kind: updated
       section: Places
     - to: places/the-marrowlands/index
       title: The Marrowlands
@@ -152,14 +156,6 @@ mw_changes:
       title: Dunny Pratt
       kind: updated
       section: People
-    - to: places/the-varrow-lands/varrow
-      title: Varrow
-      kind: updated
-      section: Places
-    - to: lore/calendar-and-sky
-      title: Calendar and Sky
-      kind: updated
-      section: Lore
 ---
 Vaharan is a cold, old land of forest, marsh and mountain. Lately, something is wrong with it. Harvests fail. Animals sicken. The winters feel longer than they used to.
 
