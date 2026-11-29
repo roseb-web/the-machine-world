@@ -9,13 +9,6 @@ mw_web:
       groups:
         - thornwick residents
       open: people/the-marrowlands/thornwick/wil-carder
-    - id: people/the-marrowlands/thornwick/pell
-      name: Pell
-      title: Mr Penn, paper and ink
-      photo: assets/pell.png
-      groups:
-        - thornwick residents
-      open: people/the-marrowlands/thornwick/pell
     - id: people/the-marrowlands/thornwick/reeve-tomas-ashdown
       name: Reeve Tomas Ashdown
       title: Head of the village
@@ -23,6 +16,13 @@ mw_web:
       groups:
         - thornwick residents
       open: people/the-marrowlands/thornwick/reeve-tomas-ashdown
+    - id: people/the-marrowlands/thornwick/pell
+      name: Pell
+      title: Mr Penn, paper and ink
+      photo: assets/pell.png
+      groups:
+        - thornwick residents
+      open: people/the-marrowlands/thornwick/pell
     - id: people/the-marrowlands/thornwick/old-corwin
       name: Old Corwin
       title: Gravedigger
@@ -37,6 +37,14 @@ mw_web:
       groups:
         - thornwick residents
       open: people/the-marrowlands/thornwick/mrs-agnes-hesk
+    - id: people/the-marrowlands/thornwick/foreman-oskar-brede
+      name: Foreman Oskar Brede
+      title: Foreman of the drawing station
+      photo: assets/brede-1-the-foreman.png
+      groups:
+        - meridian concord
+        - thornwick residents
+      open: people/the-marrowlands/thornwick/foreman-oskar-brede
     - id: people/the-marrowlands/thornwick/mother-wren
       name: Mother Wren
       title: Thornwick's chapel
@@ -59,14 +67,6 @@ mw_web:
       groups:
         - thornwick residents
       open: people/the-marrowlands/thornwick/garran-tull
-    - id: people/the-marrowlands/thornwick/foreman-oskar-brede
-      name: Foreman Oskar Brede
-      title: Foreman of the drawing station
-      photo: assets/brede-1-the-foreman.png
-      groups:
-        - meridian concord
-        - thornwick residents
-      open: people/the-marrowlands/thornwick/foreman-oskar-brede
     - id: people/the-marrowlands/thornwick/enok
       name: Enok
       title: Luca's father
@@ -85,14 +85,14 @@ mw_web:
     - id: thornwick residents
       name: Thornwick residents
       type: location
-    - id: dolvenya
-      name: Dolvenya
-      type: collective
-      open: factions/dolvenya
     - id: meridian concord
       name: Meridian Concord
       type: government
       open: factions/meridian-concord
+    - id: dolvenya
+      name: Dolvenya
+      type: collective
+      open: factions/dolvenya
   ties:
     - a: people/the-marrowlands/thornwick/wil-carder
       b: people/the-marrowlands/thornwick/enok

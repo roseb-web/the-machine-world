@@ -36,6 +36,10 @@ mw_coming_up:
 mw_changes:
   since:
   items:
+    - to: gods/mutatrix
+      title: Mutatrix
+      kind: updated
+      section: Gods
     - to: quests/six-fingered-man
       title: Six Fingered Man
       kind: new
@@ -120,10 +124,6 @@ mw_changes:
       title: Calendar and Sky
       kind: updated
       section: Lore
-    - to: people-web
-      title: People web
-      kind: new
-      section: People-web
 ---
 Vaharan is a cold, old land of forest, marsh and mountain. Lately, something is wrong with it. Harvests fail. Animals sicken. The winters feel longer than they used to.
 
