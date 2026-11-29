@@ -394,9 +394,12 @@ export default (() => {
           <section class="mw-mood mw-mood-widget">
             <div class="mw-mood-head">
               <h2>Moodboard</h2>
+              <a href={boardUrl} class="external mw-mood-link" target="_blank" rel="noopener">
+                Open on Pinterest
+              </a>
             </div>
             <div class="mw-mood-frame">
-              <a data-pin-do="embedBoard" data-pin-scale-height="420" data-pin-scale-width="140" href={boardUrl}>
+              <a data-pin-do="embedBoard" data-pin-scale-height="260" data-pin-scale-width="110" href={boardUrl}>
                 Open the moodboard on Pinterest
               </a>
             </div>
@@ -413,7 +416,10 @@ export default (() => {
 // Moodboard widgets: Pinterest's script is loaded once, only on pages that have one,
 // and asked to draw again after each page change.
 document.addEventListener("nav", () => {
-  if (!document.querySelector(".mw-mood-widget a[data-pin-do]")) return
+  const boards = document.querySelectorAll(".mw-mood-widget a[data-pin-do]")
+  if (!boards.length) return
+  // The widget only sizes its pins when it knows how wide it can be: as wide as its frame
+  for (const a of boards) a.setAttribute("data-pin-board-width", String(Math.max(240, Math.floor(a.parentElement.clientWidth - 16))))
   if (typeof window.mwPinBuild === "function") window.mwPinBuild()
   else if (!document.getElementById("mw-pinit")) {
     const s = document.createElement("script")
