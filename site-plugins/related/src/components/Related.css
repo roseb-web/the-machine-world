@@ -614,6 +614,12 @@ a.internal.mw-gchip {
 .mw-quest-status { color: var(--gray); font-size: 0.8em; }
 
 /* Moodboard from Pinterest's widget (no token): framed to sit with the rest of the page */
-.mw-mood-frame { padding: 0.6rem; border: 1px solid var(--lightgray); border-radius: 12px; background: var(--light); overflow: hidden; }
+.mw-mood-frame { padding: 0.5rem; border: 1px solid var(--lightgray); border-radius: 12px; background: color-mix(in srgb, var(--darkgray) 5%, var(--light)); overflow: hidden; }
 .mw-mood-frame > a[data-pin-do] { display: block; padding: 1rem; text-align: center; color: var(--gray); }
 .mw-mood-frame > span { max-width: 100% !important; }
+/* Pinterest's widget, made to sit in the page: no white box, no header (account and board name)
+   and no footer (Follow button). The "Open on Pinterest" link above it goes to the board. */
+.mw-mood-frame [class*="_embed_grid"] { background: transparent !important; box-shadow: none !important; border: 0 !important; }
+.mw-mood-frame [class*="_embed_grid"] * { scrollbar-color: var(--gray) transparent; }
+.mw-mood-frame [class^="PIN_"][class$="_hd"],
+.mw-mood-frame [class^="PIN_"][class$="_ft"] { display: none !important; }

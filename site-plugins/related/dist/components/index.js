@@ -618,9 +618,15 @@ a.internal.mw-gchip {
 .mw-quest-status { color: var(--gray); font-size: 0.8em; }
 
 /* Moodboard from Pinterest's widget (no token): framed to sit with the rest of the page */
-.mw-mood-frame { padding: 0.6rem; border: 1px solid var(--lightgray); border-radius: 12px; background: var(--light); overflow: hidden; }
+.mw-mood-frame { padding: 0.5rem; border: 1px solid var(--lightgray); border-radius: 12px; background: color-mix(in srgb, var(--darkgray) 5%, var(--light)); overflow: hidden; }
 .mw-mood-frame > a[data-pin-do] { display: block; padding: 1rem; text-align: center; color: var(--gray); }
 .mw-mood-frame > span { max-width: 100% !important; }
+/* Pinterest's widget, made to sit in the page: no white box, no header (account and board name)
+   and no footer (Follow button). The "Open on Pinterest" link above it goes to the board. */
+.mw-mood-frame [class*="_embed_grid"] { background: transparent !important; box-shadow: none !important; border: 0 !important; }
+.mw-mood-frame [class*="_embed_grid"] * { scrollbar-color: var(--gray) transparent; }
+.mw-mood-frame [class^="PIN_"][class$="_hd"],
+.mw-mood-frame [class^="PIN_"][class$="_ft"] { display: none !important; }
 `;
 
 // src/components/Related.tsx
@@ -856,8 +862,11 @@ var Related_default2 = (() => {
         ] })
       ] }),
       mood.length === 0 && boardUrl && /* @__PURE__ */ jsxs("section", { class: "mw-mood mw-mood-widget", children: [
-        /* @__PURE__ */ jsx("div", { class: "mw-mood-head", children: /* @__PURE__ */ jsx("h2", { children: "Moodboard" }) }),
-        /* @__PURE__ */ jsx("div", { class: "mw-mood-frame", children: /* @__PURE__ */ jsx("a", { "data-pin-do": "embedBoard", "data-pin-scale-height": "420", "data-pin-scale-width": "140", href: boardUrl, children: "Open the moodboard on Pinterest" }) })
+        /* @__PURE__ */ jsxs("div", { class: "mw-mood-head", children: [
+          /* @__PURE__ */ jsx("h2", { children: "Moodboard" }),
+          /* @__PURE__ */ jsx("a", { href: boardUrl, class: "external mw-mood-link", target: "_blank", rel: "noopener", children: "Open on Pinterest" })
+        ] }),
+        /* @__PURE__ */ jsx("div", { class: "mw-mood-frame", children: /* @__PURE__ */ jsx("a", { "data-pin-do": "embedBoard", "data-pin-scale-height": "260", "data-pin-scale-width": "110", href: boardUrl, children: "Open the moodboard on Pinterest" }) })
       ] })
     ] });
   };
@@ -866,7 +875,10 @@ var Related_default2 = (() => {
 // Moodboard widgets: Pinterest's script is loaded once, only on pages that have one,
 // and asked to draw again after each page change.
 document.addEventListener("nav", () => {
-  if (!document.querySelector(".mw-mood-widget a[data-pin-do]")) return
+  const boards = document.querySelectorAll(".mw-mood-widget a[data-pin-do]")
+  if (!boards.length) return
+  // The widget only sizes its pins when it knows how wide it can be: as wide as its frame
+  for (const a of boards) a.setAttribute("data-pin-board-width", String(Math.max(240, Math.floor(a.parentElement.clientWidth - 16))))
   if (typeof window.mwPinBuild === "function") window.mwPinBuild()
   else if (!document.getElementById("mw-pinit")) {
     const s = document.createElement("script")
