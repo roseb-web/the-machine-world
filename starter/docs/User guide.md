@@ -247,7 +247,7 @@ The tables below list every property, if you'd rather type them yourself.
 | `player_sigil` | A symbol shown instead of a portrait (factions, gods) | `[[Guild sigil.png]]` |
 | `player_themes` | Short words shown on the page's card in its section | `[light, harvest]` |
 | `player_handouts` | Images shown under **Related handouts** | `["[[Map scrap.png]]"]` |
-| `pinterest` | A Pinterest board (or section) link, shown as a moodboard | a board link |
+| `pinterest` | A Pinterest board (or section) link, shown as a moodboard at the bottom of the page. Uses Pinterest's own board widget, so it's always up to date and needs nothing setting up. | a board link |
 | `spotify` | A theme song: Spotify's small player under the header. In Spotify: **Share → Copy song link**. Album and playlist links work too. | a Spotify link |
 | `wiki_section` | Puts the page in a different menu section | `factions` |
 
@@ -514,7 +514,7 @@ A group that isn't listed shows in grey. A group called **The party** is always 
 | Menu sections | Which vault folder goes in which wiki section |
 | Public event categories | Calendarium categories that are always published |
 | Publish the timeline | Shows the Timeline page on the wiki |
-| Pinterest token | Optional, for moodboards |
+| Pinterest token | Optional. Without one, moodboards use Pinterest's own widget. With one, they're drawn in the wiki's style instead. |
 | Audiences | A password for each player, and one for you (DM). Opens their locked sections on the wiki |
 
 ---
