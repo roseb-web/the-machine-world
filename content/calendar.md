@@ -259,6 +259,13 @@ mw_calendar:
         month: 0
         day: 1
       ongoing: true
+    - name: Session 3
+      category: party
+      date:
+        year: 100
+        month: 6
+        day: 2
+      page: sessions/session-3
     - name: Session 5
       category: party
       date:
@@ -273,13 +280,6 @@ mw_calendar:
         month: 6
         day: 3
       page: sessions/session-4
-    - name: Session 3
-      category: party
-      date:
-        year: 100
-        month: 6
-        day: 2
-      page: sessions/session-3
     - name: Session 2
       category: party
       date:

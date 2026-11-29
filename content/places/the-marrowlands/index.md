@@ -2,6 +2,7 @@
 title: The Marrowlands
 player_type: Region
 banner: assets/banner-marrowlands.jpg
+pinterest: https://uk.pinterest.com/lunewaxx/the-machine/location-the-marrowlands/
 ---
 
 ## Overview

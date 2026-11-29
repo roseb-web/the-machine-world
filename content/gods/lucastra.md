@@ -9,6 +9,7 @@ player_themes:
   - Time
   - Architecture
   - Preservation
+pinterest: https://uk.pinterest.com/lunewaxx/the-machine/gods-the-kindled/
 ---
 
 ## Overview

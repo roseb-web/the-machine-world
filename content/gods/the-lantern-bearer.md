@@ -10,6 +10,7 @@ player_themes:
   - Safety
   - Companionship
   - Elements
+pinterest: https://uk.pinterest.com/lunewaxx/the-machine/gods-the-lantern-bearer/
 mw_handout_names:
   - Lore card L31 - The Lantern-Bearer
 ---

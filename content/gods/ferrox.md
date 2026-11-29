@@ -9,6 +9,7 @@ player_themes:
   - Conflict
   - Honour
   - The Unknown
+pinterest: https://uk.pinterest.com/lunewaxx/the-machine/gods-the-iron-mouth/
 ---
 
 ## Overview

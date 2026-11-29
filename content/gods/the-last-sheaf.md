@@ -9,6 +9,7 @@ player_themes:
   - Family
   - Nature
   - Seasons
+pinterest: https://uk.pinterest.com/lunewaxx/the-machine/gods-the-last-sheaf/
 ---
 
 ## Overview

@@ -36,6 +36,58 @@ mw_coming_up:
 mw_changes:
   since:
   items:
+    - to: factions/the-ink
+      title: The Ink
+      kind: updated
+      section: Factions
+    - to: factions/ordo-calathis
+      title: Ordo Calathis
+      kind: updated
+      section: Factions
+    - to: factions/meridian-concord
+      title: Meridian Concord
+      kind: updated
+      section: Factions
+    - to: places/the-varrow-lands/index
+      title: The Varrow Lands
+      kind: new
+      section: Places
+    - to: places/the-pale-front
+      title: The Pale Front
+      kind: updated
+      section: Places
+    - to: places/the-ostrand-reach
+      title: The Ostrand Reach
+      kind: new
+      section: Places
+    - to: places/the-mire/index
+      title: The Mire
+      kind: new
+      section: Places
+    - to: places/the-marrowlands/index
+      title: The Marrowlands
+      kind: updated
+      section: Places
+    - to: gods/the-one-who-sleeps
+      title: The One Who Sleeps
+      kind: updated
+      section: Gods
+    - to: gods/lucastra
+      title: Lucastra
+      kind: updated
+      section: Gods
+    - to: gods/the-last-sheaf
+      title: The Last Sheaf
+      kind: updated
+      section: Gods
+    - to: gods/the-lantern-bearer
+      title: The Lantern-Bearer
+      kind: updated
+      section: Gods
+    - to: gods/ferrox
+      title: Ferrox
+      kind: updated
+      section: Gods
     - to: gods/mutatrix
       title: Mutatrix
       kind: updated
@@ -100,24 +152,8 @@ mw_changes:
       title: Dunny Pratt
       kind: updated
       section: People
-    - to: places/the-varrow-lands/index
-      title: The Varrow Lands
-      kind: new
-      section: Places
-    - to: places/the-ostrand-reach
-      title: The Ostrand Reach
-      kind: new
-      section: Places
-    - to: places/the-mire/index
-      title: The Mire
-      kind: new
-      section: Places
     - to: places/the-varrow-lands/varrow
       title: Varrow
-      kind: updated
-      section: Places
-    - to: places/the-marrowlands/index
-      title: The Marrowlands
       kind: updated
       section: Places
     - to: lore/calendar-and-sky

@@ -3,6 +3,7 @@ title: Ordo Calathis
 player_title: The Readers
 player_type: Religious order
 banner: assets/banner-ordo.jpg
+pinterest: https://uk.pinterest.com/lunewaxx/the-machine/~faction~-ordo-calathis/
 ---
 
 ## Overview

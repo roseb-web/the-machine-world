@@ -1,6 +1,7 @@
 ---
 title: The Mire
 banner: assets/banner-mire.jpg
+pinterest: https://uk.pinterest.com/lunewaxx/the-machine/location-the-mire/
 ---
 
 ## Overview
