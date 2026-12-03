@@ -36,16 +36,16 @@ mw_coming_up:
 mw_changes:
   since:
   items:
-    - to: factions/ostrand-empire
-      title: Ostrand Empire
+    - to: factions/ordo-calathis
+      title: Ordo Calathis
       kind: updated
       section: Factions
     - to: factions/the-ink
       title: The Ink
       kind: updated
       section: Factions
-    - to: factions/ordo-calathis
-      title: Ordo Calathis
+    - to: factions/ostrand-empire
+      title: Ostrand Empire
       kind: updated
       section: Factions
     - to: factions/meridian-concord
@@ -112,50 +112,6 @@ mw_changes:
       title: The Thornwick Notice Board
       kind: new
       section: Quest log
-    - to: people/the-marrowlands/thornwick/wil-carder
-      title: Wil Carder
-      kind: updated
-      section: People
-    - to: people/the-marrowlands/thornwick/reeve-tomas-ashdown
-      title: Reeve Tomas Ashdown
-      kind: updated
-      section: People
-    - to: people/the-marrowlands/thornwick/pell
-      title: Pell
-      kind: updated
-      section: People
-    - to: people/the-marrowlands/thornwick/old-corwin
-      title: Old Corwin
-      kind: updated
-      section: People
-    - to: people/the-marrowlands/thornwick/mrs-agnes-hesk
-      title: Mrs Agnes Hesk
-      kind: updated
-      section: People
-    - to: people/the-marrowlands/thornwick/mother-wren
-      title: Mother Wren
-      kind: updated
-      section: People
-    - to: people/the-marrowlands/thornwick/jory-banks
-      title: Jory Banks
-      kind: updated
-      section: People
-    - to: people/the-marrowlands/thornwick/garran-tull
-      title: Garran Tull
-      kind: updated
-      section: People
-    - to: people/the-marrowlands/thornwick/foreman-oskar-brede
-      title: Foreman Oskar Brede
-      kind: updated
-      section: People
-    - to: people/the-marrowlands/thornwick/enok
-      title: Enok
-      kind: updated
-      section: People
-    - to: people/the-marrowlands/thornwick/dunny-pratt
-      title: Dunny Pratt
-      kind: updated
-      section: People
 ---
 Vaharan is a cold, old land of forest, marsh and mountain. Lately, something is wrong with it. Harvests fail. Animals sicken. The winters feel longer than they used to.
 

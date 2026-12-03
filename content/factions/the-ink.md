@@ -3,7 +3,6 @@ title: The Ink
 player_name: The Ink
 player_type: Secret society
 banner: assets/banner-palimpsest.jpg
-pinterest: https://uk.pinterest.com/lunewaxx/the-machine/~faction~-palimpsest/
 ---
 
 ## Overview

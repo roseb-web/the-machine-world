@@ -3,7 +3,7 @@ title: Gallery
 mw_gallery:
   - img: assets/fen-with-biscuit.webp
     description: Fen with Biscuit
-    artist: Ciara
+    artist: Antler
     date: 2026-11-20
     sessions:
       - name: Session 4

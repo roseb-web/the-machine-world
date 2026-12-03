@@ -9,13 +9,6 @@ mw_web:
       groups:
         - thornwick residents
       open: people/the-marrowlands/thornwick/wil-carder
-    - id: people/the-marrowlands/thornwick/pell
-      name: Pell
-      title: Mr Penn, paper and ink
-      photo: assets/pell.png
-      groups:
-        - thornwick residents
-      open: people/the-marrowlands/thornwick/pell
     - id: people/the-marrowlands/thornwick/reeve-tomas-ashdown
       name: Reeve Tomas Ashdown
       title: Head of the village
@@ -23,13 +16,13 @@ mw_web:
       groups:
         - thornwick residents
       open: people/the-marrowlands/thornwick/reeve-tomas-ashdown
-    - id: people/the-marrowlands/thornwick/old-corwin
-      name: Old Corwin
-      title: Gravedigger
-      photo: assets/old-corwin.png
+    - id: people/the-marrowlands/thornwick/pell
+      name: Pell
+      title: Mr Penn, paper and ink
+      photo: assets/pell.png
       groups:
         - thornwick residents
-      open: people/the-marrowlands/thornwick/old-corwin
+      open: people/the-marrowlands/thornwick/pell
     - id: people/the-marrowlands/thornwick/mrs-agnes-hesk
       name: Mrs Agnes Hesk
       title: Odds and Needs, the general store
@@ -37,21 +30,13 @@ mw_web:
       groups:
         - thornwick residents
       open: people/the-marrowlands/thornwick/mrs-agnes-hesk
-    - id: people/the-marrowlands/thornwick/mother-wren
-      name: Mother Wren
-      title: Thornwick's chapel
-      photo: assets/pasted-image-20261022211518.png
+    - id: people/the-marrowlands/thornwick/old-corwin
+      name: Old Corwin
+      title: Gravedigger
+      photo: assets/old-corwin.png
       groups:
         - thornwick residents
-        - dolvenya
-      open: people/the-marrowlands/thornwick/mother-wren
-    - id: people/the-marrowlands/thornwick/jory-banks
-      name: Jory Banks
-      title: Innkeeper of the Banked Fire
-      photo: assets/pasted-image-20261022210238.png
-      groups:
-        - thornwick residents
-      open: people/the-marrowlands/thornwick/jory-banks
+      open: people/the-marrowlands/thornwick/old-corwin
     - id: people/the-marrowlands/thornwick/garran-tull
       name: Garran Tull
       title: Village smith
@@ -67,6 +52,21 @@ mw_web:
         - meridian concord
         - thornwick residents
       open: people/the-marrowlands/thornwick/foreman-oskar-brede
+    - id: people/the-marrowlands/thornwick/mother-wren
+      name: Mother Wren
+      title: Thornwick's chapel
+      photo: assets/pasted-image-20261022211518.png
+      groups:
+        - thornwick residents
+        - dolvenya
+      open: people/the-marrowlands/thornwick/mother-wren
+    - id: people/the-marrowlands/thornwick/jory-banks
+      name: Jory Banks
+      title: Innkeeper of the Banked Fire
+      photo: assets/pasted-image-20261022210238.png
+      groups:
+        - thornwick residents
+      open: people/the-marrowlands/thornwick/jory-banks
     - id: people/the-marrowlands/thornwick/enok
       name: Enok
       title: Luca's father
@@ -85,14 +85,14 @@ mw_web:
     - id: thornwick residents
       name: Thornwick residents
       type: location
-    - id: dolvenya
-      name: Dolvenya
-      type: collective
-      open: factions/dolvenya
     - id: meridian concord
       name: Meridian Concord
       type: government
       open: factions/meridian-concord
+    - id: dolvenya
+      name: Dolvenya
+      type: collective
+      open: factions/dolvenya
   ties:
     - a: people/the-marrowlands/thornwick/wil-carder
       b: people/the-marrowlands/thornwick/enok
